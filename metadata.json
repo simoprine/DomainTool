@@ -1,0 +1,6 @@
+{
+  "name": "DomainRadar Telemetry",
+  "description": "Zero-score, data-first domain inspection and telemetry workspace for domain investors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
